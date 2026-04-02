@@ -74,6 +74,13 @@ Curieuse et motivée, je réalise régulièrement des projets pour améliorer me
 </div>
 
 ---
+## Mes stats GIT
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=hebaa1111&theme=tokyonight&count_private=true)](https://git.io/streak-stats)
+
+
+</div>
 
 ## 📫 Me contacter  
 
